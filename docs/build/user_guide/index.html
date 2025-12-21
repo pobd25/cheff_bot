@@ -1,0 +1,360 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="ru" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Руководство пользователя &mdash; документация Шеф-бот для Telegram 1.0</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=e59714d7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=9ca2116e"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/translations.js?v=cd1d70c9"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Алфавитный указатель" href="../genindex.html" />
+    <link rel="search" title="Поиск" href="../search.html" />
+    <link rel="next" title="Руководство разработчика" href="../dev_guide/index.html" />
+    <link rel="prev" title="Техническое описание проекта «Шеф-бот для Telegram»" href="../tech_desc/index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Шеф-бот для Telegram
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Поиск в документации" aria-label="Поиск в документации" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Меню навигации">
+              <p class="caption" role="heading"><span class="caption-text">Содержание:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../tech_desc/index.html">Техническое описание проекта «Шеф-бот для Telegram»</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Руководство пользователя</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id3">Введение</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id4">Начало работы</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id5">Основные команды бота</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id6">Работа с поиском рецептов</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id7">Технические особенности</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id8">Административные функции</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id9">Интерфейс бота</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id10">Пример сессии с ботом</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id11">Тестовые сценарии</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id12">Проверка работоспособности</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id13">Ограничения</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id14">Устранение неполадок</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id15">Контакты</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id16">Дополнительная информация</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../dev_guide/index.html">Руководство разработчика</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Меню навигации для мобильных устройств" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Шеф-бот для Telegram</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Навигация по страницам">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Руководство пользователя</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/user_guide/index.rst.txt" rel="nofollow"> Просмотреть исходный код страницы</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1><a class="toc-backref" href="#id17" role="doc-backlink">Руководство пользователя</a><a class="headerlink" href="#id1" title="Ссылка на этот заголовок"></a></h1>
+<nav class="contents" id="id2">
+<p class="topic-title">Содержание</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#id1" id="id17">Руководство пользователя</a></p>
+<ul>
+<li><p><a class="reference internal" href="#id3" id="id18">Введение</a></p></li>
+<li><p><a class="reference internal" href="#id4" id="id19">Начало работы</a></p></li>
+<li><p><a class="reference internal" href="#id5" id="id20">Основные команды бота</a></p></li>
+<li><p><a class="reference internal" href="#id6" id="id21">Работа с поиском рецептов</a></p></li>
+<li><p><a class="reference internal" href="#id7" id="id22">Технические особенности</a></p></li>
+<li><p><a class="reference internal" href="#id8" id="id23">Административные функции</a></p></li>
+<li><p><a class="reference internal" href="#id9" id="id24">Интерфейс бота</a></p></li>
+<li><p><a class="reference internal" href="#id10" id="id25">Пример сессии с ботом</a></p></li>
+<li><p><a class="reference internal" href="#id11" id="id26">Тестовые сценарии</a></p>
+<ul>
+<li><p><a class="reference internal" href="#id12" id="id27">Проверка работоспособности</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#id13" id="id28">Ограничения</a></p></li>
+<li><p><a class="reference internal" href="#id14" id="id29">Устранение неполадок</a></p></li>
+<li><p><a class="reference internal" href="#id15" id="id30">Контакты</a></p></li>
+<li><p><a class="reference internal" href="#id16" id="id31">Дополнительная информация</a></p></li>
+</ul>
+</li>
+</ul>
+</nav>
+<section id="id3">
+<h2><a class="toc-backref" href="#id18" role="doc-backlink">Введение</a><a class="headerlink" href="#id3" title="Ссылка на этот заголовок"></a></h2>
+<p>Шеф-бот для Telegram - это бот для поиска и управления рецептами.
+Разработан как учебный проект.</p>
+</section>
+<section id="id4">
+<h2><a class="toc-backref" href="#id19" role="doc-backlink">Начало работы</a><a class="headerlink" href="#id4" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic">
+<li><p><strong>Запуск бота:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>bot_front.py
+</pre></div>
+</div>
+</li>
+<li><p><strong>В Telegram:</strong>
+- Найдите бота по имени (&#64;ваш_бот)
+- Нажмите «Start» или отправьте команду <code class="docutils literal notranslate"><span class="pre">/start</span></code></p></li>
+</ol>
+</section>
+<section id="id5">
+<h2><a class="toc-backref" href="#id20" role="doc-backlink">Основные команды бота</a><a class="headerlink" href="#id5" title="Ссылка на этот заголовок"></a></h2>
+<p>На основе анализа кода <code class="docutils literal notranslate"><span class="pre">bot_front.py</span></code>, бот поддерживает следующие команды:</p>
+<ol class="arabic">
+<li><p><strong>``/start``</strong> - Начало работы, приветственное сообщение</p>
+<p><em>Пример:</em> <code class="docutils literal notranslate"><span class="pre">/start</span></code></p>
+</li>
+<li><p><strong>``/help``</strong> - Справка, список доступных команд</p>
+<p><em>Пример:</em> <code class="docutils literal notranslate"><span class="pre">/help</span></code></p>
+</li>
+<li><p><strong>``/menu``</strong> - Показать меню нового поиска</p>
+<p><em>Пример:</em> <code class="docutils literal notranslate"><span class="pre">/menu</span></code></p>
+<p><em>Функционал:</em> Отображает меню для начала поиска рецептов</p>
+</li>
+<li><p><strong>``/history``</strong> - Показать историю поиска</p>
+<p><em>Пример:</em> <code class="docutils literal notranslate"><span class="pre">/history</span></code></p>
+<p><em>Функционал:</em> Отображает предыдущие поисковые запросы пользователя</p>
+</li>
+</ol>
+</section>
+<section id="id6">
+<h2><a class="toc-backref" href="#id21" role="doc-backlink">Работа с поиском рецептов</a><a class="headerlink" href="#id6" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Процесс поиска:</strong></p>
+<ol class="arabic simple">
+<li><p>Отправьте команду <code class="docutils literal notranslate"><span class="pre">/menu</span></code></p></li>
+<li><p>Следуйте инструкциям бота</p></li>
+<li><p>Введите критерии поиска</p></li>
+<li><p>Получите результаты</p></li>
+</ol>
+<p><strong>История поиска:</strong></p>
+<ul class="simple">
+<li><p>Все поисковые запросы сохраняются</p></li>
+<li><p>Просмотр истории: команда <code class="docutils literal notranslate"><span class="pre">/history</span></code></p></li>
+<li><p>История хранится для каждого пользователя отдельно</p></li>
+</ul>
+</section>
+<section id="id7">
+<h2><a class="toc-backref" href="#id22" role="doc-backlink">Технические особенности</a><a class="headerlink" href="#id7" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic simple">
+<li><p><strong>База данных:</strong> SQLite (файл <code class="docutils literal notranslate"><span class="pre">chefbot.db</span></code>)</p></li>
+<li><p><strong>История поиска:</strong> Класс <code class="docutils literal notranslate"><span class="pre">SearchHistory</span></code> в <code class="docutils literal notranslate"><span class="pre">bot_back.py</span></code></p></li>
+<li><p><strong>Основная логика:</strong> Модуль <code class="docutils literal notranslate"><span class="pre">recep.py</span></code></p></li>
+</ol>
+</section>
+<section id="id8">
+<h2><a class="toc-backref" href="#id23" role="doc-backlink">Административные функции</a><a class="headerlink" href="#id8" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Для разработчиков и администраторов:</strong></p>
+<ol class="arabic">
+<li><p><strong>Очистка дубликатов:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>clean_duplicates.py<span class="w">        </span><span class="c1"># Базовая очистка</span>
+python<span class="w"> </span>clean_all_duplicates.py<span class="w">    </span><span class="c1"># Полная очистка</span>
+python<span class="w"> </span>clean_fixed.py<span class="w">             </span><span class="c1"># Исправленная версия</span>
+python<span class="w"> </span>remove_duplicates.py<span class="w">       </span><span class="c1"># Удаление дубликатов</span>
+</pre></div>
+</div>
+</li>
+<li><p><strong>Проверка структуры БД:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>check_structure.py
+</pre></div>
+</div>
+</li>
+<li><p><strong>Копирование базы данных:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>rescopbd.py
+</pre></div>
+</div>
+</li>
+<li><p><strong>Исправление работы с изображениями:</strong>
+- Модуль <code class="docutils literal notranslate"><span class="pre">imghdr_fix.py</span></code> содержит исправления</p></li>
+</ol>
+</section>
+<section id="id9">
+<h2><a class="toc-backref" href="#id24" role="doc-backlink">Интерфейс бота</a><a class="headerlink" href="#id9" title="Ссылка на этот заголовок"></a></h2>
+<p>Бот использует:</p>
+<ol class="arabic simple">
+<li><p><strong>Текстовые команды</strong> - начинаются с <code class="docutils literal notranslate"><span class="pre">/</span></code></p></li>
+<li><p><strong>Inline-кнопки</strong> - для интерактивного меню</p></li>
+<li><p><strong>Текстовые ответы</strong> - результаты поиска и информация</p></li>
+</ol>
+</section>
+<section id="id10">
+<h2><a class="toc-backref" href="#id25" role="doc-backlink">Пример сессии с ботом</a><a class="headerlink" href="#id10" title="Ссылка на этот заголовок"></a></h2>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Пользователь: /start
+Бот: Добро пожаловать! Я помогу найти рецепты.
+     Используйте /menu для поиска, /history для просмотра истории.
+
+Пользователь: /menu
+Бот: [Показывает меню поиска с inline-кнопками]
+
+Пользователь: [Вводит ингредиенты через интерфейс]
+Бот: [Выполняет поиск в базе данных]
+     [Показывает результаты поиска]
+     [Сохраняет поиск в историю]
+
+Пользователь: /history
+Бот: [Показывает последние 10 поисковых запросов]
+     Каждая запись содержит:
+     - Время поиска
+     - Использованные ингредиенты
+     - Количество найденных рецептов
+     - Список до 3 найденных рецептов
+</pre></div>
+</div>
+</section>
+<section id="id11">
+<h2><a class="toc-backref" href="#id26" role="doc-backlink">Тестовые сценарии</a><a class="headerlink" href="#id11" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Сценарий 1: Первый запуск бота</strong></p>
+<ol class="arabic simple">
+<li><p>Запустите бота: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">bot_front.py</span></code></p></li>
+<li><p>В Telegram найдите бота по токену из <code class="docutils literal notranslate"><span class="pre">config.py</span></code></p></li>
+<li><p>Отправьте команду <code class="docutils literal notranslate"><span class="pre">/start</span></code></p></li>
+<li><p>Проверьте получение приветственного сообщения</p></li>
+</ol>
+<p><strong>Ожидаемый результат:</strong> Бот отвечает приветствием и инструкциями.</p>
+<p><strong>Сценарий 2: Поиск рецептов</strong></p>
+<ol class="arabic simple">
+<li><p>Отправьте команду <code class="docutils literal notranslate"><span class="pre">/menu</span></code></p></li>
+<li><p>Введите ингредиенты для поиска (например: «томат, огурец, лук»)</p></li>
+<li><p>Дождитесь результатов поиска</p></li>
+</ol>
+<p><strong>Ожидаемый результат:</strong> Бот показывает найденные рецепты.</p>
+<p><strong>Сценарий 3: Просмотр истории поиска</strong></p>
+<ol class="arabic simple">
+<li><p>Выполните несколько поисков через <code class="docutils literal notranslate"><span class="pre">/menu</span></code></p></li>
+<li><p>Отправьте команду <code class="docutils literal notranslate"><span class="pre">/history</span></code></p></li>
+<li><p>Проверьте отображение истории</p></li>
+</ol>
+<p><strong>Ожидаемый результат:</strong> Бот показывает историю последних поисков.</p>
+<p><strong>Сценарий 4: Очистка данных</strong></p>
+<ol class="arabic simple">
+<li><p>Запустите скрипт очистки: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">clean_duplicates.py</span></code></p></li>
+<li><p>Проверьте целостность БД: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">check_structure.py</span></code></p></li>
+</ol>
+<p><strong>Ожидаемый результат:</strong> Скрипты выполняются без ошибок.</p>
+<p><strong>Сценарий 5: Резервное копирование</strong></p>
+<ol class="arabic simple">
+<li><p>Запустите скрипт копирования: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">rescopbd.py</span></code></p></li>
+<li><p>Проверьте создание резервной копии базы данных</p></li>
+</ol>
+<p><strong>Ожидаемый результат:</strong> Создана копия файла <code class="docutils literal notranslate"><span class="pre">chefbot.db</span></code>.</p>
+<section id="id12">
+<h3><a class="toc-backref" href="#id27" role="doc-backlink">Проверка работоспособности</a><a class="headerlink" href="#id12" title="Ссылка на этот заголовок"></a></h3>
+<p><strong>Проверка 1: Подключение к базе данных</strong>
+- Запустите <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">db.py</span></code>
+- Проверьте создание/подключение к <code class="docutils literal notranslate"><span class="pre">chefbot.db</span></code></p>
+<p><strong>Проверка 2: Структура базы данных</strong>
+- Запустите <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">check_structure.py</span></code>
+- Проверьте наличие таблиц: recipes, ingredients, recipe_ingredients</p>
+<p><strong>Проверка 3: Работа истории поиска</strong>
+- Выполните поиск через бота
+- Проверьте создание/обновление JSON файла истории</p>
+</section>
+</section>
+<section id="id13">
+<h2><a class="toc-backref" href="#id28" role="doc-backlink">Ограничения</a><a class="headerlink" href="#id13" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic simple">
+<li><p>Учебный проект</p></li>
+<li><p>Ограниченный набор функций</p></li>
+<li><p>Требует технической настройки</p></li>
+<li><p>Локальный запуск (не размещён на сервере)</p></li>
+</ol>
+</section>
+<section id="id14">
+<h2><a class="toc-backref" href="#id29" role="doc-backlink">Устранение неполадок</a><a class="headerlink" href="#id14" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Бот не отвечает:</strong>
+1. Проверьте запущен ли бот: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">bot_front.py</span></code>
+2. Проверьте интернет-соединение
+3. Проверьте токен бота в <code class="docutils literal notranslate"><span class="pre">config.py</span></code></p>
+<p><strong>Ошибки базы данных:</strong>
+1. Запустите проверку: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">check_structure.py</span></code>
+2. Проверьте наличие файла <code class="docutils literal notranslate"><span class="pre">chefbot.db</span></code>
+3. Запустите инициализацию БД: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">db.py</span></code></p>
+<p><strong>Дубликаты в данных:</strong>
+1. Используйте скрипты очистки
+2. Проверьте целостность данных</p>
+</section>
+<section id="id15">
+<h2><a class="toc-backref" href="#id30" role="doc-backlink">Контакты</a><a class="headerlink" href="#id15" title="Ссылка на этот заголовок"></a></h2>
+<p>По вопросам использования обращайтесь к разработчику проекта.</p>
+</section>
+<section id="id16">
+<h2><a class="toc-backref" href="#id31" role="doc-backlink">Дополнительная информация</a><a class="headerlink" href="#id16" title="Ссылка на этот заголовок"></a></h2>
+<ul class="simple">
+<li><p>Исходный код: <a class="reference external" href="https://github.com/pobd25/kursovaya">https://github.com/pobd25/kursovaya</a></p></li>
+<li><p>Техническая документация: в папке <code class="docutils literal notranslate"><span class="pre">docs/</span></code></p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Нижняя область">
+        <a href="../tech_desc/index.html" class="btn btn-neutral float-left" title="Техническое описание проекта «Шеф-бот для Telegram»" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Предыдущая</a>
+        <a href="../dev_guide/index.html" class="btn btn-neutral float-right" title="Руководство разработчика" accesskey="n" rel="next">Следующая <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Авторские права 2024, Ваше Имя. </p>
+  </div>
+
+  Собрано при помощи <a href="https://www.sphinx-doc.org/">Sphinx</a> с использованием
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">темы,</a>
+    предоставленной <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

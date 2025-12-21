@@ -1,0 +1,13 @@
+﻿ИНСТРУКЦИЯ ПО УСТАНОВКЕ PANDOC:
+
+1. Откройте браузер
+2. Перейдите на: https://github.com/jgm/pandoc/releases/latest
+3. Скачайте Windows installer (pandoc-X.X-windows-x86_64.msi)
+4. Запустите установщик
+5. После установки перезапустите PowerShell
+
+ИЛИ установите через Chocolatey (если есть):
+choco install pandoc
+
+ИЛИ через Scoop:
+scoop install pandoc

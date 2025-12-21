@@ -7,6 +7,270 @@
     <list default="true" id="8ac8ad3a-6b8f-449b-8c22-20af0115898e" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.venv/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx-0.28.1.dist-info/INSTALLER" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx-0.28.1.dist-info/METADATA" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx-0.28.1.dist-info/RECORD" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx-0.28.1.dist-info/WHEEL" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx-0.28.1.dist-info/entry_points.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx-0.28.1.dist-info/licenses/LICENSE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/__version__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/__version__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_api.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_auth.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_auth.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_client.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_client.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_config.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_content.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_content.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_decoders.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_decoders.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_exceptions.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_exceptions.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_main.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_models.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_multipart.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_multipart.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_status_codes.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_status_codes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/asgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/base.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/base.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/default.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/default.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/mock.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/mock.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_transports/wsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_types.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_types.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_urlparse.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_urlparse.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/httpx/_utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/INSTALLER" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/METADATA" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/RECORD" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/REQUESTED" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/WHEEL" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/licenses/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/licenses/LICENSE.dual" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/python_telegram_bot-22.5.dist-info/licenses/LICENSE.lesser" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/__main__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/__main__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_birthdate.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_bot.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_bot.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botcommand.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botcommand.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botcommandscope.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botcommandscope.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botdescription.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botdescription.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botname.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_botname.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_business.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_callbackquery.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_callbackquery.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chat.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chat.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatadministratorrights.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatadministratorrights.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatbackground.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatboost.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatfullinfo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatinvitelink.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatinvitelink.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatjoinrequest.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatjoinrequest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatlocation.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatlocation.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatmember.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatmember.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatmemberupdated.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatmemberupdated.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatpermissions.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_chatpermissions.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_checklists.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_choseninlineresult.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_choseninlineresult.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_copytextbutton.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_dice.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_dice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_directmessagepricechanged.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_directmessagestopic.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/_basemedium.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/_basemedium.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/_basethumbedmedium.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/_basethumbedmedium.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/_inputstorycontent.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/animation.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/animation.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/audio.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/audio.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/chatphoto.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/chatphoto.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/contact.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/contact.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/document.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/document.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/file.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/file.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/inputfile.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/inputfile.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/inputmedia.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/inputmedia.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/inputprofilephoto.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/inputsticker.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/inputsticker.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/location.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/location.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/photosize.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/photosize.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/sticker.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/sticker.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/venue.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/venue.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/video.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/video.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/videonote.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/videonote.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/voice.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_files/voice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_forcereply.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_forcereply.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_forumtopic.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_forumtopic.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_games/callbackgame.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_games/callbackgame.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_games/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_games/game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_games/gamehighscore.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_games/gamehighscore.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_gifts.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_giveaway.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinekeyboardbutton.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinekeyboardbutton.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinekeyboardmarkup.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinekeyboardmarkup.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequery.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequery.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresult.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresult.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultarticle.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultarticle.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultaudio.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultaudio.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedaudio.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedaudio.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcacheddocument.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcacheddocument.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedgif.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedgif.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedmpeg4gif.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedmpeg4gif.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedphoto.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedphoto.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedsticker.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedsticker.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedvideo.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedvideo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedvoice.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcachedvoice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcontact.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultcontact.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultdocument.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultdocument.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultgame.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultgame.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultgif.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultgif.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultlocation.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultlocation.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultmpeg4gif.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultmpeg4gif.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultphoto.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultphoto.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultsbutton.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultsbutton.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultvenue.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultvenue.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultvideo.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultvideo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultvoice.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inlinequeryresultvoice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputcontactmessagecontent.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputcontactmessagecontent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputinvoicemessagecontent.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputinvoicemessagecontent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputlocationmessagecontent.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputlocationmessagecontent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputmessagecontent.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputmessagecontent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputtextmessagecontent.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputtextmessagecontent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputvenuemessagecontent.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/inputvenuemessagecontent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inline/preparedinlinemessage.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_inputchecklist.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_keyboardbutton.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_keyboardbutton.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_keyboardbuttonpolltype.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_keyboardbuttonpolltype.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_keyboardbuttonrequest.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_keyboardbuttonrequest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_linkpreviewoptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_loginurl.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_loginurl.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_menubutton.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_menubutton.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_message.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_message.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messageautodeletetimerchanged.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messageautodeletetimerchanged.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messageentity.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messageentity.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messageid.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messageid.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messageorigin.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_messagereactionupdated.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_ownedgift.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_paidmedia.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_paidmessagepricechanged.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/credentials.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/credentials.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/data.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/encryptedpassportelement.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/encryptedpassportelement.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/passportdata.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/passportdata.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/passportelementerrors.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/passportelementerrors.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/passportfile.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_passport/passportfile.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/invoice.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/invoice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/labeledprice.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/labeledprice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/orderinfo.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/orderinfo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/precheckoutquery.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/precheckoutquery.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/refundedpayment.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/shippingaddress.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/shippingaddress.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/shippingoption.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/shippingoption.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/shippingquery.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/shippingquery.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/stars/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/stars/affiliateinfo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/stars/revenuewithdrawalstate.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/stars/staramount.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/stars/startransactions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/stars/transactionpartner.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/successfulpayment.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_payment/successfulpayment.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_poll.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_poll.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_proximityalerttriggered.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_proximityalerttriggered.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_reaction.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_reply.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_replykeyboardmarkup.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_replykeyboardmarkup.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_replykeyboardremove.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_replykeyboardremove.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_sentwebappmessage.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_sentwebappmessage.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_shared.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_shared.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_story.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_story.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_storyarea.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_suggestedpost.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_switchinlinequerychosenchat.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_switchinlinequerychosenchat.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_telegramobject.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_telegramobject.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_uniquegift.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_update.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_update.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_user.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_userprofilephotos.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_userprofilephotos.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/argumentparsing.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/argumentparsing.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/datetime.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/datetime.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/defaultvalue.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/defaultvalue.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/entities.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/enum.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/enum.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/files.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/files.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/logging.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/logging.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/markup.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/markup.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/repr.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/repr.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/strings.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/types.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/types.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/usernames.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/warnings.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/warnings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/warnings_transition.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_utils/warnings_transition.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_version.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_version.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_videochat.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_videochat.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_webappdata.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_webappdata.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_webappinfo.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_webappinfo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_webhookinfo.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_webhookinfo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_writeaccessallowed.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/_writeaccessallowed.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/constants.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/constants.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/error.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/error.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_aioratelimiter.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_aioratelimiter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_application.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_application.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_applicationbuilder.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_applicationbuilder.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_basepersistence.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_basepersistence.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_baseratelimiter.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_baseratelimiter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_baseupdateprocessor.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_baseupdateprocessor.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_callbackcontext.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_callbackcontext.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_callbackdatacache.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_callbackdatacache.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_contexttypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_contexttypes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_defaults.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_defaults.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_dictpersistence.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_dictpersistence.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_extbot.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_extbot.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/basehandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/businessconnectionhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/businessmessagesdeletedhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/callbackqueryhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/chatboosthandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/chatjoinrequesthandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/chatmemberhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/choseninlineresulthandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/commandhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/conversationhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/inlinequeryhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/messagehandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/messagereactionhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/paidmediapurchasedhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/pollanswerhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/pollhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/precheckoutqueryhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/prefixhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/shippingqueryhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/stringcommandhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/stringregexhandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_handlers/typehandler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_jobqueue.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_jobqueue.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_picklepersistence.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_picklepersistence.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_updater.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_updater.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/_update_parsing.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/asyncio.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/networkloop.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/stack.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/stack.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/trackingdict.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/trackingdict.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/types.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/types.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/webhookhandler.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/_utils/webhookhandler.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/filters.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/ext/filters.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/helpers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_baserequest.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_baserequest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_httpxrequest.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_httpxrequest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_requestdata.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_requestdata.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_requestparameter.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/request/_requestparameter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/warnings.py" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Lib/site-packages/telegram/warnings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.venv/Scripts/httpx.exe" beforeDir="false" afterPath="$PROJECT_DIR$/.venv/Scripts/httpx.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/check_structure.py" beforeDir="false" afterPath="$PROJECT_DIR$/check_structure.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chefbot.db" beforeDir="false" afterPath="$PROJECT_DIR$/chefbot.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clean_all_duplicates.py" beforeDir="false" afterPath="$PROJECT_DIR$/clean_all_duplicates.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clean_duplicates.py" beforeDir="false" afterPath="$PROJECT_DIR$/clean_duplicates.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clean_fixed.py" beforeDir="false" afterPath="$PROJECT_DIR$/clean_fixed.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.py" beforeDir="false" afterPath="$PROJECT_DIR$/db.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rescopbd.py" beforeDir="false" afterPath="$PROJECT_DIR$/rescopbd.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/search_history.json" beforeDir="false" afterPath="$PROJECT_DIR$/search_history.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,17 +296,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.bd.executor": "Run",
-    "Python.bot_backend.executor": "Run",
-    "Python.bot_front.executor": "Run",
-    "Python.config.executor": "Run",
-    "Python.recepies.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.bd.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bot_backend.executor&quot;: &quot;Run&quot;,
+    &quot;Python.bot_front.executor&quot;: &quot;Run&quot;,
+    &quot;Python.check_structure.executor&quot;: &quot;Run&quot;,
+    &quot;Python.clean_all_duplicates.executor&quot;: &quot;Run&quot;,
+    &quot;Python.clean_duplicates.executor&quot;: &quot;Run&quot;,
+    &quot;Python.clean_fixed.executor&quot;: &quot;Run&quot;,
+    &quot;Python.config.executor&quot;: &quot;Run&quot;,
+    &quot;Python.recepies.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/asus/Desktop/ботик/pythonProject3&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

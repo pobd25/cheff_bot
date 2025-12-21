@@ -1,0 +1,158 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="ru" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Архитектура системы &mdash; документация Шеф-бот для Telegram 1.0</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=e59714d7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=9ca2116e"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/translations.js?v=cd1d70c9"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Алфавитный указатель" href="../genindex.html" />
+    <link rel="search" title="Поиск" href="../search.html" />
+    <link rel="next" title="Требования" href="requirements.html" />
+    <link rel="prev" title="Обзор проекта" href="overview.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Шеф-бот для Telegram
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Поиск в документации" aria-label="Поиск в документации" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Меню навигации">
+              <p class="caption" role="heading"><span class="caption-text">Содержание:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Техническое описание</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="overview.html">Обзор проекта</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Архитектура системы</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id2">Общая структура</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id3">Основные модули</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id4">Поток данных</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id5">База данных</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="requirements.html">Требования</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../user_guide/index.html">Руководство пользователя</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../dev_guide/index.html">Руководство разработчика</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Меню навигации для мобильных устройств" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Шеф-бот для Telegram</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Навигация по страницам">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html">Техническое описание</a></li>
+      <li class="breadcrumb-item active">Архитектура системы</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/tech_desc/architecture.rst.txt" rel="nofollow"> Просмотреть исходный код страницы</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1>Архитектура системы<a class="headerlink" href="#id1" title="Ссылка на этот заголовок"></a></h1>
+<section id="id2">
+<h2>Общая структура<a class="headerlink" href="#id2" title="Ссылка на этот заголовок"></a></h2>
+<p>Система состоит из следующих основных компонентов:</p>
+</section>
+<section id="id3">
+<h2>Основные модули<a class="headerlink" href="#id3" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic simple">
+<li><p><strong>main.py</strong> - точка входа, инициализация бота</p></li>
+<li><p><strong>handlers.py</strong> - обработчики команд Telegram</p></li>
+<li><p><strong>keyboards.py</strong> - клавиатуры и кнопки</p></li>
+<li><p><strong>states.py</strong> - состояния конечного автомата (FSM)</p></li>
+<li><p><strong>database.py</strong> - работа с базой данных</p></li>
+<li><p><strong>config.py</strong> - конфигурационные параметры</p></li>
+</ol>
+</section>
+<section id="id4">
+<h2>Поток данных<a class="headerlink" href="#id4" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic simple">
+<li><p>Пользователь отправляет команду в Telegram</p></li>
+<li><p>Бот получает сообщение через aiogram</p></li>
+<li><p>Соответствующий обработчик из handlers.py обрабатывает команду</p></li>
+<li><p>Бизнес-логика взаимодействует с базой данных</p></li>
+<li><p>Формируется ответ и отправляется пользователю</p></li>
+</ol>
+</section>
+<section id="id5">
+<h2>База данных<a class="headerlink" href="#id5" title="Ссылка на этот заголовок"></a></h2>
+<p>Используется SQLite с таблицами:</p>
+<ul class="simple">
+<li><p><strong>recipes</strong> - рецепты</p></li>
+<li><p><strong>ingredients</strong> - ингредиенты</p></li>
+<li><p><strong>recipe_ingredients</strong> - связь рецептов и ингредиентов</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Нижняя область">
+        <a href="overview.html" class="btn btn-neutral float-left" title="Обзор проекта" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Предыдущая</a>
+        <a href="requirements.html" class="btn btn-neutral float-right" title="Требования" accesskey="n" rel="next">Следующая <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Авторские права 2024, Ваше Имя. </p>
+  </div>
+
+  Собрано при помощи <a href="https://www.sphinx-doc.org/">Sphinx</a> с использованием
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">темы,</a>
+    предоставленной <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

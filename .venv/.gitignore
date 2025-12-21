@@ -5,7 +5,6 @@
 *.env
 secrets.txt
 passwords.txt
-
 config.py
 search_history.json
 __pycache__/

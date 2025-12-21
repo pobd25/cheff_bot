@@ -1,0 +1,421 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="ru" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Руководство разработчика &mdash; документация Шеф-бот для Telegram 1.0</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=e59714d7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=9ca2116e"></script>
+      <script src="../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/translations.js?v=cd1d70c9"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Алфавитный указатель" href="../genindex.html" />
+    <link rel="search" title="Поиск" href="../search.html" />
+    <link rel="prev" title="Руководство пользователя" href="../user_guide/index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Шеф-бот для Telegram
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Поиск в документации" aria-label="Поиск в документации" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Меню навигации">
+              <p class="caption" role="heading"><span class="caption-text">Содержание:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../tech_desc/index.html">Техническое описание проекта «Шеф-бот для Telegram»</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../user_guide/index.html">Руководство пользователя</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Руководство разработчика</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id3">Введение</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id4">Структура проекта</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id5">Архитектура</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id6">Детали реализации</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#bot-front-py">bot_front.py</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#bot-back-py">bot_back.py</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id7">Алгоритмы работы</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id8">Установка и запуск</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id9">Работа с базой данных</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id10">Скрипты обслуживания</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id11">Тестирование</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id12">Логирование</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id13">Известные проблемы</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id14">Дальнейшее развитие</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id15">Версионирование</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id16">Лицензия</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Меню навигации для мобильных устройств" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Шеф-бот для Telegram</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Навигация по страницам">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Руководство разработчика</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/dev_guide/index.rst.txt" rel="nofollow"> Просмотреть исходный код страницы</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1><a class="toc-backref" href="#id17" role="doc-backlink">Руководство разработчика</a><a class="headerlink" href="#id1" title="Ссылка на этот заголовок"></a></h1>
+<nav class="contents" id="id2">
+<p class="topic-title">Содержание</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#id1" id="id17">Руководство разработчика</a></p>
+<ul>
+<li><p><a class="reference internal" href="#id3" id="id18">Введение</a></p></li>
+<li><p><a class="reference internal" href="#id4" id="id19">Структура проекта</a></p></li>
+<li><p><a class="reference internal" href="#id5" id="id20">Архитектура</a></p></li>
+<li><p><a class="reference internal" href="#id6" id="id21">Детали реализации</a></p>
+<ul>
+<li><p><a class="reference internal" href="#bot-front-py" id="id22">bot_front.py</a></p></li>
+<li><p><a class="reference internal" href="#bot-back-py" id="id23">bot_back.py</a></p></li>
+<li><p><a class="reference internal" href="#id7" id="id24">Алгоритмы работы</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#id8" id="id25">Установка и запуск</a></p></li>
+<li><p><a class="reference internal" href="#id9" id="id26">Работа с базой данных</a></p></li>
+<li><p><a class="reference internal" href="#id10" id="id27">Скрипты обслуживания</a></p></li>
+<li><p><a class="reference internal" href="#id11" id="id28">Тестирование</a></p></li>
+<li><p><a class="reference internal" href="#id12" id="id29">Логирование</a></p></li>
+<li><p><a class="reference internal" href="#id13" id="id30">Известные проблемы</a></p></li>
+<li><p><a class="reference internal" href="#id14" id="id31">Дальнейшее развитие</a></p></li>
+<li><p><a class="reference internal" href="#id15" id="id32">Версионирование</a></p></li>
+<li><p><a class="reference internal" href="#id16" id="id33">Лицензия</a></p></li>
+</ul>
+</li>
+</ul>
+</nav>
+<section id="id3">
+<h2><a class="toc-backref" href="#id18" role="doc-backlink">Введение</a><a class="headerlink" href="#id3" title="Ссылка на этот заголовок"></a></h2>
+<p>Проект «Шеф-бот для Telegram» - учебный проект на Python.</p>
+</section>
+<section id="id4">
+<h2><a class="toc-backref" href="#id19" role="doc-backlink">Структура проекта</a><a class="headerlink" href="#id4" title="Ссылка на этот заголовок"></a></h2>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>pythonProject3/
+├── bot_front.py              # Telegram бот (основной файл)
+├── bot_back.py               # Логика поиска и история
+├── recep.py                  # Работа с рецептами
+├── db.py                     # База данных SQLite
+├── config.py                 # Конфигурация
+├── check_structure.py        # Проверка структуры БД
+├── clean_duplicates.py       # Очистка дубликатов
+├── clean_all_duplicates.py   # Полная очистка дубликатов
+├── clean_fixed.py            # Исправленная очистка
+├── remove_duplicates.py      # Удаление дубликатов
+├── imghdr_fix.py             # Исправление для изображений
+├── novayabd.py               # (Пустой файл)
+├── rescopbd.py               # Копирование БД
+└── requirements.txt          # Зависимости
+</pre></div>
+</div>
+</section>
+<section id="id5">
+<h2><a class="toc-backref" href="#id20" role="doc-backlink">Архитектура</a><a class="headerlink" href="#id5" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Frontend (Telegram интерфейс):</strong>
+- <code class="docutils literal notranslate"><span class="pre">bot_front.py</span></code> - обработка команд Telegram
+- Команды: <code class="docutils literal notranslate"><span class="pre">/start</span></code>, <code class="docutils literal notranslate"><span class="pre">/help</span></code>, <code class="docutils literal notranslate"><span class="pre">/menu</span></code>, <code class="docutils literal notranslate"><span class="pre">/history</span></code>
+- Использует библиотеку <code class="docutils literal notranslate"><span class="pre">python-telegram-bot</span></code></p>
+<p><strong>Backend (Логика):</strong>
+- <code class="docutils literal notranslate"><span class="pre">bot_back.py</span></code> - класс <code class="docutils literal notranslate"><span class="pre">SearchHistory</span></code>, функции поиска
+- <code class="docutils literal notranslate"><span class="pre">recep.py</span></code> - работа с рецептами</p>
+<p><strong>База данных:</strong>
+- <code class="docutils literal notranslate"><span class="pre">db.py</span></code> - инициализация SQLite базы
+- Таблицы: <code class="docutils literal notranslate"><span class="pre">recipes</span></code>, <code class="docutils literal notranslate"><span class="pre">ingredients</span></code>, <code class="docutils literal notranslate"><span class="pre">recipe_ingredients</span></code></p>
+<p><strong>Утилиты:</strong>
+- Скрипты очистки (<code class="docutils literal notranslate"><span class="pre">clean_*.py</span></code>)
+- Проверка структуры (<code class="docutils literal notranslate"><span class="pre">check_structure.py</span></code>)
+- Копирование БД (<code class="docutils literal notranslate"><span class="pre">rescopbd.py</span></code>)</p>
+</section>
+<section id="id6">
+<h2><a class="toc-backref" href="#id21" role="doc-backlink">Детали реализации</a><a class="headerlink" href="#id6" title="Ссылка на этот заголовок"></a></h2>
+<section id="bot-front-py">
+<h3><a class="toc-backref" href="#id22" role="doc-backlink">bot_front.py</a><a class="headerlink" href="#bot-front-py" title="Ссылка на этот заголовок"></a></h3>
+<p><strong>Основные обработчики команд:</strong></p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Регистрация обработчиков команд</span>
+<span class="n">app</span><span class="o">.</span><span class="n">add_handler</span><span class="p">(</span><span class="n">CommandHandler</span><span class="p">(</span><span class="s2">&quot;start&quot;</span><span class="p">,</span> <span class="n">start</span><span class="p">))</span>
+<span class="n">app</span><span class="o">.</span><span class="n">add_handler</span><span class="p">(</span><span class="n">CommandHandler</span><span class="p">(</span><span class="s2">&quot;help&quot;</span><span class="p">,</span> <span class="n">help_menu</span><span class="p">))</span>
+<span class="n">app</span><span class="o">.</span><span class="n">add_handler</span><span class="p">(</span><span class="n">CommandHandler</span><span class="p">(</span><span class="s2">&quot;menu&quot;</span><span class="p">,</span> <span class="n">show_new_search_menu</span><span class="p">))</span>
+<span class="n">app</span><span class="o">.</span><span class="n">add_handler</span><span class="p">(</span><span class="n">CommandHandler</span><span class="p">(</span><span class="s2">&quot;history&quot;</span><span class="p">,</span> <span class="n">show_search_history</span><span class="p">))</span>
+</pre></div>
+</div>
+<p><strong>Конфигурация бота:</strong>
+Токен бота задаётся в файле <code class="docutils literal notranslate"><span class="pre">config.py</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="n">TOKEN</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;TOKEN&#39;</span><span class="p">,</span> <span class="s1">&#39;8445860483:AAHiZC3gIQfqCNckmWd369AoCOfkpPzaGSg&#39;</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="bot-back-py">
+<h3><a class="toc-backref" href="#id23" role="doc-backlink">bot_back.py</a><a class="headerlink" href="#bot-back-py" title="Ссылка на этот заголовок"></a></h3>
+<p><strong>Класс SearchHistory:</strong></p>
+<p>Класс для управления историей поиска пользователей:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">SearchHistory</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">user_id</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">user_id</span> <span class="o">=</span> <span class="n">user_id</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">history</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_load_history</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_load_history</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Загрузка истории из JSON файла</span>
+        <span class="c1"># При ошибках возвращает пустой список</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_save_history</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Сохранение истории в JSON файл</span>
+        <span class="c1"># Сохраняет только последние 10 записей</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">add_search</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ingredients</span><span class="p">,</span> <span class="n">recipes_found</span><span class="p">):</span>
+        <span class="c1"># Добавление нового поиска в историю</span>
+        <span class="c1"># Сохраняет: timestamp, ингредиенты, количество найденных рецептов</span>
+        <span class="c1"># Ограничивает историю 10 последними записями</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_history</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Получение истории поиска в обратном порядке (последние первые)</span>
+</pre></div>
+</div>
+<p><strong>Функции поиска:</strong></p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">search_in_database</span><span class="p">(</span><span class="n">ingredients</span><span class="p">):</span>
+    <span class="c1"># Поиск рецептов в базе данных по списку ингредиентов</span>
+    <span class="c1"># Использует SQLite подключение</span>
+    <span class="c1"># Возвращает идентификаторы найденных рецептов</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">get_recipe_from_db</span><span class="p">(</span><span class="n">recipe_id</span><span class="p">):</span>
+    <span class="c1"># Получение полной информации о рецепте по ID</span>
+    <span class="c1"># Подключается к базе данных SQLite</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">get_similar_recipes</span><span class="p">(</span><span class="n">found_ingredients</span><span class="p">):</span>
+    <span class="c1"># Поиск похожих рецептов</span>
+    <span class="c1"># Использует расширенный поиск по ингредиентам</span>
+</pre></div>
+</div>
+<p><strong>Файлы данных:</strong>
+- <code class="docutils literal notranslate"><span class="pre">HISTORY_FILE</span></code> - JSON файл для хранения истории поиска
+- <code class="docutils literal notranslate"><span class="pre">DB_FILE</span></code> - SQLite база данных (<code class="docutils literal notranslate"><span class="pre">chefbot.db</span></code>)</p>
+</section>
+<section id="id7">
+<h3><a class="toc-backref" href="#id24" role="doc-backlink">Алгоритмы работы</a><a class="headerlink" href="#id7" title="Ссылка на этот заголовок"></a></h3>
+<p><strong>Алгоритм 1: Поиск рецептов</strong></p>
+<ol class="arabic simple">
+<li><p>Пользователь отправляет команду <code class="docutils literal notranslate"><span class="pre">/menu</span></code></p></li>
+<li><p>Бот запрашивает ингредиенты для поиска</p></li>
+<li><p>Вызывается функция <code class="docutils literal notranslate"><span class="pre">search_in_database(ingredients)</span></code></p></li>
+<li><p>Результаты передаются в <code class="docutils literal notranslate"><span class="pre">SearchHistory.add_search()</span></code></p></li>
+<li><p>История сохраняется в JSON файл</p></li>
+</ol>
+<p><strong>Алгоритм 2: Управление историей поиска</strong></p>
+<ol class="arabic simple">
+<li><p>При создании объекта <code class="docutils literal notranslate"><span class="pre">SearchHistory(user_id)</span></code> загружается история из JSON</p></li>
+<li><p>Каждый новый поиск добавляется через <code class="docutils literal notranslate"><span class="pre">add_search()</span></code></p></li>
+<li><p>История ограничивается 10 последними записями</p></li>
+<li><p>При запросе <code class="docutils literal notranslate"><span class="pre">/history</span></code> возвращаются записи в обратном порядке</p></li>
+</ol>
+<p><strong>Алгоритм 3: Работа с базой данных</strong></p>
+<ol class="arabic simple">
+<li><p>Подключение к SQLite: <code class="docutils literal notranslate"><span class="pre">sqlite3.connect(DB_FILE)</span></code></p></li>
+<li><p>Выполнение SQL-запросов через cursor</p></li>
+<li><p>Закрытие соединения после выполнения операций</p></li>
+</ol>
+</section>
+</section>
+<section id="id8">
+<h2><a class="toc-backref" href="#id25" role="doc-backlink">Установка и запуск</a><a class="headerlink" href="#id8" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic">
+<li><p><strong>Установка зависимостей:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>python-telegram-bot
+</pre></div>
+</div>
+</li>
+<li><p><strong>Настройка конфигурации:</strong>
+- Отредактируйте <code class="docutils literal notranslate"><span class="pre">config.py</span></code>
+- Укажите токен бота</p></li>
+<li><p><strong>Инициализация БД:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>db.py
+</pre></div>
+</div>
+</li>
+<li><p><strong>Запуск бота:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>bot_front.py
+</pre></div>
+</div>
+</li>
+</ol>
+</section>
+<section id="id9">
+<h2><a class="toc-backref" href="#id26" role="doc-backlink">Работа с базой данных</a><a class="headerlink" href="#id9" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Основные операции:</strong></p>
+<ol class="arabic">
+<li><p>Подключение:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">sqlite3</span>
+<span class="n">conn</span> <span class="o">=</span> <span class="n">sqlite3</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="s1">&#39;chefbot.db&#39;</span><span class="p">)</span>
+<span class="n">cursor</span> <span class="o">=</span> <span class="n">conn</span><span class="o">.</span><span class="n">cursor</span><span class="p">()</span>
+</pre></div>
+</div>
+</li>
+<li><p>Выполнение запросов:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">cursor</span><span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="s2">&quot;SELECT * FROM recipes WHERE ...&quot;</span><span class="p">)</span>
+<span class="n">results</span> <span class="o">=</span> <span class="n">cursor</span><span class="o">.</span><span class="n">fetchall</span><span class="p">()</span>
+</pre></div>
+</div>
+</li>
+<li><p>Сохранение изменений:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">conn</span><span class="o">.</span><span class="n">commit</span><span class="p">()</span>
+<span class="n">conn</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</pre></div>
+</div>
+</li>
+</ol>
+</section>
+<section id="id10">
+<h2><a class="toc-backref" href="#id27" role="doc-backlink">Скрипты обслуживания</a><a class="headerlink" href="#id10" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic">
+<li><p><strong>Очистка дубликатов:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="c1"># Разные варианты очистки</span>
+python<span class="w"> </span>clean_duplicates.py
+python<span class="w"> </span>clean_all_duplicates.py
+python<span class="w"> </span>clean_fixed.py
+python<span class="w"> </span>remove_duplicates.py
+</pre></div>
+</div>
+</li>
+<li><p><strong>Проверка структуры:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>check_structure.py
+</pre></div>
+</div>
+</li>
+<li><p><strong>Резервное копирование:</strong></p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>rescopbd.py
+</pre></div>
+</div>
+</li>
+<li><p><strong>Исправление изображений:</strong>
+- Модуль <code class="docutils literal notranslate"><span class="pre">imghdr_fix.py</span></code></p></li>
+</ol>
+</section>
+<section id="id11">
+<h2><a class="toc-backref" href="#id28" role="doc-backlink">Тестирование</a><a class="headerlink" href="#id11" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Ручное тестирование:</strong></p>
+<ol class="arabic simple">
+<li><p>Запустите бота: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">bot_front.py</span></code></p></li>
+<li><p>В Telegram протестируйте команды:
+- <code class="docutils literal notranslate"><span class="pre">/start</span></code> - приветствие
+- <code class="docutils literal notranslate"><span class="pre">/help</span></code> - справка
+- <code class="docutils literal notranslate"><span class="pre">/menu</span></code> - меню поиска
+- <code class="docutils literal notranslate"><span class="pre">/history</span></code> - история</p></li>
+<li><p>Проверьте работу поиска</p></li>
+<li><p>Проверьте сохранение истории</p></li>
+</ol>
+</section>
+<section id="id12">
+<h2><a class="toc-backref" href="#id29" role="doc-backlink">Логирование</a><a class="headerlink" href="#id12" title="Ссылка на этот заголовок"></a></h2>
+<p>Проект использует стандартное логирование Python:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">logging</span>
+<span class="n">logging</span><span class="o">.</span><span class="n">basicConfig</span><span class="p">(</span>
+    <span class="n">level</span><span class="o">=</span><span class="n">logging</span><span class="o">.</span><span class="n">INFO</span><span class="p">,</span>
+    <span class="nb">format</span><span class="o">=</span><span class="s1">&#39;</span><span class="si">%(asctime)s</span><span class="s1"> - </span><span class="si">%(name)s</span><span class="s1"> - </span><span class="si">%(levelname)s</span><span class="s1"> - </span><span class="si">%(message)s</span><span class="s1">&#39;</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="id13">
+<h2><a class="toc-backref" href="#id30" role="doc-backlink">Известные проблемы</a><a class="headerlink" href="#id13" title="Ссылка на этот заголовок"></a></h2>
+<ol class="arabic simple">
+<li><p><strong>Пустой файл:</strong> <code class="docutils literal notranslate"><span class="pre">novayabd.py</span></code></p></li>
+<li><p><strong>Дублирование кода:</strong> Несколько скриптов очистки с похожей функциональностью</p></li>
+<li><p><strong>Минимальная обработка ошибок:</strong> Требуется улучшение обработки исключений</p></li>
+<li><p><strong>Отсутствие тестов:</strong> Нет автоматических тестов</p></li>
+</ol>
+</section>
+<section id="id14">
+<h2><a class="toc-backref" href="#id31" role="doc-backlink">Дальнейшее развитие</a><a class="headerlink" href="#id14" title="Ссылка на этот заголовок"></a></h2>
+<p><strong>Возможные улучшения:</strong></p>
+<ol class="arabic simple">
+<li><p>Добавление новых команд поиска</p></li>
+<li><p>Улучшение интерфейса (больше inline-кнопок)</p></li>
+<li><p>Добавление миграций базы данных</p></li>
+<li><p>Создание unit-тестов</p></li>
+<li><p>Рефакторинг дублирующегося кода</p></li>
+<li><p>Добавление веб-интерфейса для администрирования</p></li>
+</ol>
+</section>
+<section id="id15">
+<h2><a class="toc-backref" href="#id32" role="doc-backlink">Версионирование</a><a class="headerlink" href="#id15" title="Ссылка на этот заголовок"></a></h2>
+<p>Проект использует Git для контроля версий:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>add<span class="w"> </span>.
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Описание изменений&quot;</span>
+git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>main
+</pre></div>
+</div>
+</section>
+<section id="id16">
+<h2><a class="toc-backref" href="#id33" role="doc-backlink">Лицензия</a><a class="headerlink" href="#id16" title="Ссылка на этот заголовок"></a></h2>
+<p>Учебный проект. Может использоваться для обучения и модификации.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Нижняя область">
+        <a href="../user_guide/index.html" class="btn btn-neutral float-left" title="Руководство пользователя" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Предыдущая</a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Авторские права 2024, Ваше Имя. </p>
+  </div>
+
+  Собрано при помощи <a href="https://www.sphinx-doc.org/">Sphinx</a> с использованием
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">темы,</a>
+    предоставленной <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
