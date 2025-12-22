@@ -21,12 +21,9 @@ def main():
 # импортируем токен из файла config.py
 try:
     from config import TOKEN
-    if TOKEN is None:
-        print("ошибочка, нет токена")
-        raise ImportError
 except ImportError:
-    print("Токен не найден! Добавьте переменную TOKEN в окружение")
-    exit(1)
+    print("ошибочка, нет токена")
+    TOKEN = None
 # импорт бэка
 from bot_back import (
     SearchHistory,
@@ -323,10 +320,11 @@ async def main_menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 # запуск бота
-def main():
-    if not TOKEN:
-        print("Токен не найден! Проверьте переменную окружения TOKEN")
-        exit(1)
+if not TOKEN:
+    print("ошибочка, нет токена")
+    print("токен не найден")
+    return
+
 # проверка подключения к базе данных
     try:
         conn = sqlite3.connect(DB_FILE)
